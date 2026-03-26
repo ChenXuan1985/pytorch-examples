@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Training outputs
+results/
+*.pt
+*.pth
+checkpoints/
+
+# Logs
+*.log
