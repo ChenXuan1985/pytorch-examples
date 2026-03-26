@@ -1,1 +1,28 @@
 *.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# PyTorch / Training outputs
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+training_summary.json
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
